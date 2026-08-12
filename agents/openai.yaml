@@ -1,0 +1,4 @@
+interface:
+  display_name: "Enterprise AI Fieldbook"
+  short_description: "把企业 AI 线索转成可落地、可交付、可验证的方案"
+  default_prompt: "Use $enterprise-ai-fieldbook to turn this business problem into a scoped AI delivery plan."
