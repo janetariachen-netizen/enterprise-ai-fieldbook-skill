@@ -14,7 +14,8 @@ Sell and deliver a measurable business outcome around one workflow; do not begin
 3. Build the narrow solution boundary: inputs, retrieval, reasoning, tools, human review, outputs, exceptions, and audit.
 4. Use `references/pilot-and-roi.md` to define baseline, acceptance, shadow mode, launch gates, and ROI.
 5. Choose a delivery model from `references/service-models.md`.
-6. Hand off SOPs, ownership, monitoring, retraining/update triggers, incident path, and expansion criteria.
+6. Record model, agent-harness, platform, and proprietary-service dependencies; define portable interfaces, substitution tests, and an exit path where lock-in would materially affect the customer.
+7. Hand off SOPs, ownership, monitoring, retraining/update triggers, incident path, and expansion criteria.
 
 ## Rules
 
@@ -22,6 +23,7 @@ Sell and deliver a measurable business outcome around one workflow; do not begin
 - Treat access control, tenant separation, audit, and rollback as product features.
 - Do not automate a broken or unowned process before mapping it.
 - Prefer assisted execution and shadow mode before autonomous writes.
+- Measure production adoption, workflow impact, quality, and eval feedback as outcomes. Treat token volume as a cost and capacity signal, not the primary success metric.
 - Make the service boundary and human responsibility explicit.
 
 ## Output
