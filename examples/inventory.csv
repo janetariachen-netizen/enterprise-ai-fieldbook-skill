@@ -1,0 +1,4 @@
+sku,site,unit,on_hand,allocated
+BOX-01,A,each,100,30
+BOX-02,A,,24,4
+BOX-03,B,each,18,

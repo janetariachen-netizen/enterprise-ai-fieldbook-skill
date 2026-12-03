@@ -1,0 +1,3 @@
+candidate,frequency,rules,data,risk_control,measurement,owner,total,decision
+Order-status draft,5,4,4,5,4,5,27,Try with human review
+Replenishment suggestion,4,3,2,2,3,3,17,Wait for unit and stock reconciliation
